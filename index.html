@@ -4,15 +4,15 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="邦勞島 Poblacion 全新裝潢獨立房屋出租：約100平方米、2房1.5衛、私有院子與專屬停車位，月租 ₱40,000。" />
+<meta name="description" content="Bohol Diver House — 邦勞島 Poblacion 全新裝潢獨立房屋出租：約100平方米、2房1.5衛、私有院子與專屬停車位，月租 ₱40,000。" />
 <link rel="icon" href="data:," />
-<title>邦勞島 Poblacion 獨立房屋出租｜月租 ₱40,000</title>
+<title>Bohol Diver House｜邦勞島 Poblacion 獨立房屋出租・月租 ₱40,000</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
 <!--
   ══════════════════════════════════════════════════════════════
-  房屋出租網頁範本 — 編輯說明
+  Bohol Diver House 房屋出租網頁 — 編輯說明
   1. 文字內容直接在下方 HTML 修改（標題、租金、設備、須知）。
   2. 照片：直接引用 Airbnb CDN（a0.muscache.com）的房源照片
      網址（47 張，im_w=1200），不內嵌圖片檔案，index.html
@@ -81,7 +81,7 @@
   .nav .cta{background:var(--teal);color:#fff!important;font-weight:700}
   .nav .cta:hover{background:var(--teal-deep)}
   @media (max-width:640px){
-    .nav .brand{display:none}
+    .nav .brand{font-size:14px}
     .nav-in{flex-wrap:wrap;padding-top:6px}
     .nav-in .lang-toggle{margin-left:auto}
     .nav nav{order:3;width:100%}
@@ -100,7 +100,8 @@
   .hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;padding-top:44px;padding-bottom:40px;align-items:center}
   .loc{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;
     background:rgba(255,255,255,.14);padding:5px 12px;border-radius:999px}
-  .hero h1{font-size:clamp(28px,4.6vw,44px);font-weight:900;margin:16px 0 12px}
+  .hero h1{font-size:clamp(34px,5.2vw,52px);font-weight:900;margin:16px 0 8px;letter-spacing:.01em}
+  .hero .tagline{font-family:"Noto Serif TC","Noto Sans TC",serif;font-size:clamp(18px,2.6vw,23px);font-weight:700;color:#ffd9ae;margin:0 0 12px;line-height:1.45}
   .hero .sub{color:#cfe3da;font-size:16px;margin:0 0 20px;max-width:34em}
   .badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
   .badges span{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 12px;font-size:13.5px;font-weight:500}
@@ -274,7 +275,7 @@
 
 <header class="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="#top">Poblacion <span>獨立房屋出租</span></a>
+    <a class="brand" href="#top">Bohol Diver <span>House</span></a>
     <nav aria-label="頁面導覽">
       <a href="#rent">租金</a>
       <a href="#photos">照片</a>
@@ -300,7 +301,8 @@
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
           Poblacion・邦勞島（Panglao）・菲律賓
         </span>
-        <h1>全新裝潢獨立房屋出租，鄰近居民生活區與菜市場，居住機能極佳</h1>
+        <h1>Bohol Diver House</h1>
+        <p class="tagline">全新裝潢獨立房屋出租，鄰近居民生活區與菜市場，居住機能極佳</p>
         <p class="sub">整棟約 100 平方米，溫潤木質調搭配現代簡約風，採光通風良好、格局方正。附私有院子與專屬停車位，鄰居單純友善、環境清淨。</p>
         <div class="badges">
           <span>整棟出租</span><span>全新裝潢</span><span>90% 全新傢俱</span>
@@ -605,7 +607,8 @@
 <footer>
   <div class="wrap foot-in">
     <div>
-      <b>Poblacion 獨立房屋出租</b><br>
+      <b>Bohol Diver House</b><br>
+      Poblacion 獨立房屋出租<br>
       Panglao North Coast Road, Bgy. Poblacion 附近・邦勞島・菲律賓
     </div>
     <div>
@@ -803,7 +806,7 @@ function buildMessage(){
   var msg = document.getElementById('fMsg').value.trim();
   var lines = [];
   if (LANG === 'en'){
-    lines.push("Hello, I'd like to inquire about the detached house for rent in Poblacion, Panglao (₱40,000/month).");
+    lines.push("Hello, I'd like to inquire about Bohol Diver House, the detached house for rent in Poblacion, Panglao (₱40,000/month).");
     if (name) lines.push('Name: ' + name);
     if (date) lines.push('Preferred move-in date: ' + date);
     lines.push('Rental term: ' + term);
@@ -811,7 +814,7 @@ function buildMessage(){
     if (msg) lines.push('My question: ' + msg);
     lines.push('Thank you!');
   } else {
-    lines.push('您好，我想詢問邦勞島 Poblacion 獨立房屋出租（月租 ₱40,000）。');
+    lines.push('您好，我想詢問 Bohol Diver House（邦勞島 Poblacion 獨立房屋出租，月租 ₱40,000）。');
     if (name) lines.push('稱呼：' + name);
     if (date) lines.push('預計入住日期：' + date);
     lines.push('租期：' + term);
@@ -857,7 +860,6 @@ document.getElementById('waBtn').addEventListener('click', function(){
 
 /* ── 中英文雙語：靜態文字對照表（改中文文案時同步改這裡）── */
 var I18N = {
-  "獨立房屋出租":"House for Rent",
   "租金":"Rent", "照片":"Photos", "周邊機能":"Nearby", "設備":"Amenities",
   "入住須知":"House Rules", "預約看房":"Book a Viewing",
   "Poblacion・邦勞島（Panglao）・菲律賓":"Poblacion · Panglao Island · Philippines",
@@ -979,10 +981,10 @@ function setLang(lang){
   var en = lang === 'en';
   document.documentElement.lang = en ? 'en' : 'zh-Hant';
   document.title = en
-    ? 'Detached House for Rent in Poblacion, Panglao | ₱40,000/month'
+    ? 'Bohol Diver House | Detached House for Rent in Poblacion, Panglao — ₱40,000/month'
     : zhTitle;
   if (metaDesc) metaDesc.setAttribute('content', en
-    ? 'Newly renovated detached house for rent in Poblacion, Panglao: about 100 sqm, 2 bedrooms, 1.5 bathrooms, private yard and dedicated parking. ₱40,000/month.'
+    ? 'Bohol Diver House — newly renovated detached house for rent in Poblacion, Panglao: about 100 sqm, 2 bedrooms, 1.5 bathrooms, private yard and dedicated parking. ₱40,000/month.'
     : zhDesc);
   textNodes.forEach(function(t){
     var key = t.zh.trim();
