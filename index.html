@@ -9,7 +9,7 @@
 <title>Bohol Diver House｜邦勞島 Poblacion 獨立房屋出租・月租 ₱40,000</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@600;700;900&display=swap" rel="stylesheet">
 <!--
   ══════════════════════════════════════════════════════════════
   Bohol Diver House 房屋出租網頁 — 編輯說明
@@ -27,9 +27,10 @@
      免費空間，再用 Google Sites 的「嵌入網址」嵌入本頁。
      GitHub Pages：把本檔命名為 index.html 放到 repo 根目錄，
      再到 Settings → Pages 選 main 分支即可發布。
-  5. 中英文雙語：右上角可切換中文 / English，預設中文。
-     英文翻譯在頁面底部 script 的 I18N 對照表，以及 ROOMS 的
-     nameEn / descEn、AMENITIES_EN；改中文文案時記得同步改英文。
+  5. 中英韓三語：右上角可切換中文 / English / 한국어，預設中文。
+     英文、韓文翻譯在頁面底部 script 的 I18N / I18N_KO 對照表，
+     以及 ROOMS 的 nameEn / descEn / nameKo / descKo、
+     AMENITIES_EN / AMENITIES_KO；改中文文案時記得同步改英韓文。
   ══════════════════════════════════════════════════════════════
 -->
 <style>
@@ -82,6 +83,7 @@
   .nav .cta:hover{background:var(--teal-deep)}
   @media (max-width:640px){
     .nav .brand{font-size:14px}
+    .lang-toggle button{padding:7px 10px;font-size:13px}
     .nav-in{flex-wrap:wrap;padding-top:6px}
     .nav-in .lang-toggle{margin-left:auto}
     .nav nav{order:3;width:100%}
@@ -92,8 +94,13 @@
   .lang-toggle{display:flex;border:1.5px solid var(--line);border-radius:999px;
     overflow:hidden;flex:none;margin-left:10px;background:var(--surface)}
   .lang-toggle button{border:none;background:transparent;color:var(--muted);
-    font:inherit;font-size:13.5px;font-weight:700;padding:7px 14px;cursor:pointer;min-height:36px}
+    font:inherit;font-size:13.5px;font-weight:700;padding:7px 12px;cursor:pointer;min-height:36px;white-space:nowrap}
   .lang-toggle button.active{background:var(--teal);color:#fff}
+  html[lang="ko"] body{font-family:"Noto Sans KR","Noto Sans TC",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+  html[lang="ko"] h1,html[lang="ko"] h2,html[lang="ko"] h3,
+  html[lang="ko"] .hero .tagline,html[lang="ko"] .price,
+  html[lang="ko"] .rent-main .big{font-family:"Noto Serif KR","Noto Serif TC",serif}
+  html[lang="ko"] .rent-main .big small{font-family:"Noto Sans KR",sans-serif}
 
   /* ── Hero ── */
   .hero{background:linear-gradient(160deg,var(--teal-deep),var(--teal) 70%);color:#f2f7f4}
@@ -284,9 +291,10 @@
       <a href="#rules">入住須知</a>
       <a class="cta" href="#contact">預約看房</a>
     </nav>
-    <div class="lang-toggle" role="group" aria-label="語言切換 / Language">
+    <div class="lang-toggle" role="group" aria-label="語言切換 / Language / 언어 선택">
       <button type="button" id="langZh" class="active" aria-pressed="true">中文</button>
       <button type="button" id="langEn" aria-pressed="false">EN</button>
+      <button type="button" id="langKo" aria-pressed="false">한국어</button>
     </div>
   </div>
 </header>
@@ -391,7 +399,7 @@
             <tr><th>週租折扣</th><td>15%</td></tr>
             <tr><th>月租折扣</th><td>50%</td></tr>
           </table>
-          <p class="fine">短租價格依日期浮動，以 <a href="https://www.airbnb.com.tw/rooms/1792795334249024173" target="_blank" rel="noopener">Airbnb 房源頁</a> 顯示為準。</p>
+          <p class="fine">短租價格依日期浮動，詳見 <a href="https://www.airbnb.com.tw/rooms/1792795334249024173" target="_blank" rel="noopener">Airbnb 房源頁</a>。</p>
         </div>
       </div>
     </div>
@@ -643,38 +651,47 @@ var ROOMS = [
   { name:"客廳",     count:5,  cls:"",         photos:["https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/4cb1289a-4dde-4fe7-814d-d8e25582957c.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/25a07d0e-52d0-4887-ae5a-ae97e2139b17.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/89c3216f-c301-4a6a-978b-8a5f75caae83.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/577189e0-a3af-4582-a3c5-dd5940df84e6.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/975960df-41b0-4467-93c6-c5d70447f7a6.jpeg?im_w=1200"],
     desc:"沙發可展開為沙發床，附茶几與電視櫃，採光通風良好。",
     nameEn:"Living Room", descEn:"The sofa converts into a sofa bed; coffee table and TV console included, with good natural light and ventilation.",
+    nameKo:"거실", descKo:"소파를 소파베드로 펼칠 수 있고 커피 테이블과 TV장이 있어요. 채광과 환기가 좋아요.",
     icon:'<path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 18h18M5 10V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3M6 21v-3M18 21v-3"/>' },
   { name:"全套廚房", count:9,  cls:"c-wood",   photos:["https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/db370e51-4ca3-46d4-808f-42e3cfb72e27.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/5f20865f-c7b2-493a-864a-43321400d55e.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/9d8b4ef4-f600-4d07-9e53-102d8a3738fa.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/26b4745b-4bb8-4470-b3b7-73842eeb8776.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/1284408c-265b-411b-8d80-59b2b738a7b9.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/53e93c1c-b210-4244-af82-c1cfda7b5476.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/c0188be2-ab22-4448-90d0-0c3fc3447fd1.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/3c1211a8-1fdd-4d54-b5e8-40e46904ab9d.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/de6be497-3d0e-4966-9ae6-39d5494d2f47.jpeg?im_w=1200"],
     desc:"廚房中島台、抽油煙機、冰箱、微波爐、咖啡機與基本廚具餐具一應俱全。",
     nameEn:"Full Kitchen", descEn:"Kitchen island, range hood, refrigerator, microwave, coffee maker, and basic cookware and tableware — everything you need.",
+    nameKo:"풀옵션 주방", descKo:"주방 아일랜드, 레인지후드, 냉장고, 전자레인지, 커피메이커와 기본 조리도구·식기가 모두 갖춰져 있어요.",
     icon:'<path d="M4 21V8M20 21V8M4 8h16M4 13h16M8 8v5M16 8v5"/>' },
   { name:"用餐區",   count:6,  cls:"c-sand",   photos:["https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/8635f473-70ba-44fb-98ca-1a62408b1c19.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/c513968a-e25e-4246-9b9f-99ab967a9497.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/327e8ee8-0904-4533-8dde-1cbd611451ae.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/98f14c20-2137-41a8-a61a-066bd34e716f.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/a0e7d5ca-b552-4d81-b8b6-8112499811a7.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/f478251c-1cb8-435d-bef9-6e6cf3eb6cde.jpeg?im_w=1200"],
     desc:"餐桌椅配置舒適，與廚房、客廳相連，日常用餐與朋友小聚都方便。",
     nameEn:"Dining Area", descEn:"Comfortable dining set connected to the kitchen and living room, handy for daily meals and small get-togethers.",
+    nameKo:"다이닝 공간", descKo:"식탁과 의자가 편안하게 배치되어 있고 주방·거실과 이어져 있어 일상 식사와 작은 모임에 편리해요.",
     icon:'<path d="M4 11h16M6 11v9M18 11v9M9 11V7a3 3 0 0 1 6 0v4"/>' },
   { name:"臥室 1",   count:11, cls:"c-sea",    photos:["https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/dbd64793-a006-409b-acaa-03157b741031.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/ac213d8a-a7ab-46bf-abb8-c47c28d38eb0.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/75616cf8-94aa-48a0-a320-31f2bb8e9f90.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/c65cd6cc-022f-4163-8f72-bf3d599d6dd3.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/83c72fd1-af60-4550-bc0e-7f98048f5366.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/c03b8a86-15ee-4753-9010-75c7098b9479.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/61548723-eeba-4107-bb3f-6d99ee124f29.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/210c771d-8482-44de-b2c1-98716eb3365b.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/55f5c567-c577-492b-b956-dbd036343bf2.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/1dfb4360-8a22-4fe9-a680-5988fb138253.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/a2acf8fb-066e-4bb2-a5c9-379d3b88771a.jpeg?im_w=1200"],
     desc:"主臥雙人床，附衣櫃／壁櫥、遮光窗簾與紗窗，冷氣配備。",
     nameEn:"Bedroom 1", descEn:"Master bedroom with a double bed, wardrobe/closet, blackout curtains, window screens, and air conditioning.",
+    nameKo:"침실 1", descKo:"안방 더블베드와 옷장/붙박이장, 암막 커튼과 방충망, 에어컨을 갖췄어요.",
     icon:'<path d="M3 18v-8M3 14h18v4M3 16h18M6 14v-2a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>' },
   { name:"臥室 2",   count:6,  cls:"c-slate",  photos:["https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/2d08d168-a55c-416e-90b0-6b36d08b3a4d.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/c1e0d024-d2c8-4c22-a333-8aa0d5fb1878.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/5a0801a4-bda6-4c0c-8a7e-6d46ac4c1bfb.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/69940b75-b10d-4189-8bd6-f90bb053657c.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/c819829c-0647-4789-8c80-4d699aca2860.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/3e9e8b78-5c87-4655-b535-84f6bf2597bd.jpeg?im_w=1200"],
     desc:"客房雙層床。目前暫定為貯藏室，如需使用請事先申請開啟。",
     nameEn:"Bedroom 2", descEn:"Guest room with a bunk bed. Currently used as a storage room; please ask in advance if you would like to use this room.",
+    nameKo:"침실 2", descKo:"게스트룸 2층 침대. 현재는 창고로 사용 중이니, 사용하시려면 미리 신청해 주세요.",
     icon:'<path d="M4 4v16M20 4v16M4 9h16M4 16h16M7 9V7h5v2M7 16v-2h5v2"/>' },
   { name:"全套衛浴", count:6,  cls:"c-sea",    photos:["https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/cf4ee4e1-5e28-4640-98d7-31ac5c9833b9.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/85c50d01-ea79-4645-9e55-164af76eff0f.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/885e8e7c-0097-445f-b1d9-6740eb5f601f.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/244a5859-440c-4cbd-8cc7-373a8a454a73.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/f638a37b-30c5-4a95-ad24-db0145004964.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/7529b0ca-d374-4655-9002-331bee2b43ca.jpeg?im_w=1200"],
     desc:"附熱水與吹風機，乾淨明亮。",
     nameEn:"Full Bathroom", descEn:"With hot water and a hair dryer; clean and bright.",
+    nameKo:"욕실", descKo:"온수와 헤어드라이어가 있고 깨끗하고 밝아요.",
     icon:'<path d="M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-2zM6 12V6a2 2 0 0 1 4 0"/>' },
   { name:"廁所",     count:1,  cls:"c-slate",  photos:["https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/113d84cb-da28-4507-9072-a8ce08836a33.jpeg?im_w=1200"],
     desc:"獨立廁所，與全套衛浴合計 1.5 間衛浴。",
     nameEn:"Toilet", descEn:"Separate toilet — together with the full bathroom, 1.5 bathrooms in total.",
+    nameKo:"화장실", descKo:"별도 화장실로, 욕실과 합쳐 총 1.5개의 욕실 공간이에요.",
     icon:'<path d="M7 3h7v6H7zM7 9c0 5 2 7 5 7h4M8 21l1.5-5"/>' },
   { name:"洗衣間",   count:2,  cls:"c-leaf",   photos:["https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/d8d464bd-5de1-4181-9744-17f0e1658280.jpeg?im_w=1200","https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/10d4cf87-6d21-41b4-8cb4-016d41d88b55.jpeg?im_w=1200"],
     desc:"附洗衣機與曬衣架，院子也可曬衣。",
     nameEn:"Laundry Room", descEn:"Washing machine and drying rack included; laundry can also be hung out in the yard.",
+    nameKo:"세탁실", descKo:"세탁기와 건조대가 있고, 마당에서도 빨래를 널 수 있어요.",
     icon:'<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6h.01M11 6h3"/>' },
   { name:"外觀與院子", count:1, cls:"c-leaf",  photos:["https://a0.muscache.com/im/pictures/hosting/Hosting-1792795334249024173/original/b37e688e-15a6-4a83-a438-6c71285ada37.jpeg?im_w=1200"],
     desc:"私有院子附戶外家具與專屬停車位，可曬衣、種花、朋友聚會烤肉。",
     nameEn:"Exterior & Yard", descEn:"Private yard with outdoor furniture and a dedicated parking space — for drying laundry, gardening, and BBQ get-togethers with friends.",
+    nameKo:"외관과 마당", descKo:"야외 가구와 전용 주차 공간이 있는 전용 마당에서 빨래 건조, 정원 가꾸기, 친구들과의 바비큐 모임을 즐길 수 있어요.",
     icon:'<path d="M12 21v-8M12 13c0-3.5 2.5-6 6.5-6 0 4-2.5 6.5-6.5 6zM12 13c0-3.5-2.5-6-6.5-6 0 4 2.5 6.5 6.5 6z"/>' }
 ];
 
@@ -693,6 +710,13 @@ var AMENITIES_EN = [
   "Hair dryer","Basic cookware & tableware","Outdoor furniture","Clothes drying rack","Dedicated parking space"
 ];
 var NOT_PROVIDED_EN = ["Wi-Fi not provided"];
+var AMENITIES_KO = [
+  "에어컨 3대","냉장고","세탁기","선풍기","전자레인지","커피메이커",
+  "레인지후드","주방 아일랜드","식탁과 의자","소파 (소파베드로 전환 가능)",
+  "커피 테이블","TV장","옷장 / 붙박이장","암막 커튼과 방충망","온수",
+  "헤어드라이어","기본 조리도구와 식기","야외 가구","빨래 건조대","전용 주차 공간"
+];
+var NOT_PROVIDED_KO = ["Wi-Fi 제공되지 않음"];
 
 function svgIcon(path, w){
   return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">'+path+'</svg>';
@@ -703,17 +727,19 @@ var gallery = document.getElementById('gallery');
 function renderGallery(){
   gallery.innerHTML = '';
   ROOMS.forEach(function(r, i){
-    var name = LANG === 'en' ? r.nameEn : r.name;
+    var name = LANG === 'en' ? r.nameEn : LANG === 'ko' ? r.nameKo : r.name;
     var btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'g-item';
     btn.setAttribute('aria-label', LANG === 'en'
       ? name + ', ' + r.count + ' photos, tap to browse'
+      : LANG === 'ko'
+      ? name + ', 사진 ' + r.count + '장, 눌러서 보기'
       : name + '，共 ' + r.count + ' 張照片，點看全部照片');
     var visual = '<img src="'+r.photos[0]+'" alt="'+name+'" loading="lazy" style="aspect-ratio:4/3;width:100%;object-fit:cover;border-radius:14px">';
     btn.innerHTML = visual +
       '<div class="g-meta"><b>'+name+'</b><span>'+r.count+
-      (LANG === 'en' ? ' photos' : ' 張照片')+'</span></div>';
+      (LANG === 'en' ? ' photos' : LANG === 'ko' ? '장 사진' : ' 張照片')+'</span></div>';
     btn.addEventListener('click', function(){ openLightbox(i); });
     gallery.appendChild(btn);
   });
@@ -725,9 +751,11 @@ var dlg = document.getElementById('lightbox');
 var currentRoom = -1, currentPhoto = 0;
 function fillLightbox(i){
   var r = ROOMS[i];
-  var name = LANG === 'en' ? r.nameEn : r.name;
+  var name = LANG === 'en' ? r.nameEn : LANG === 'ko' ? r.nameKo : r.name;
   document.getElementById('lbTitle').textContent = LANG === 'en'
     ? name + ' (' + r.count + ' photos)'
+    : LANG === 'ko'
+    ? name + ' (사진 ' + r.count + '장)'
     : name + '（' + r.count + ' 張照片）';
   var img = document.getElementById('lbImg');
   img.src = r.photos[currentPhoto];
@@ -736,20 +764,20 @@ function fillLightbox(i){
   var multi = r.photos.length > 1;
   document.getElementById('lbPrev').style.display = multi ? '' : 'none';
   document.getElementById('lbNext').style.display = multi ? '' : 'none';
-  document.getElementById('lbPrev').setAttribute('aria-label', LANG === 'en' ? 'Previous photo' : '上一張');
-  document.getElementById('lbNext').setAttribute('aria-label', LANG === 'en' ? 'Next photo' : '下一張');
+  document.getElementById('lbPrev').setAttribute('aria-label', LANG === 'en' ? 'Previous photo' : LANG === 'ko' ? '이전 사진' : '上一張');
+  document.getElementById('lbNext').setAttribute('aria-label', LANG === 'en' ? 'Next photo' : LANG === 'ko' ? '다음 사진' : '下一張');
   var thumbs = document.getElementById('lbThumbs');
   thumbs.innerHTML = '';
   if (multi) r.photos.forEach(function(src, j){
     var b = document.createElement('button');
     b.type = 'button';
     if (j === currentPhoto) b.className = 'active';
-    b.setAttribute('aria-label', (LANG === 'en' ? 'Photo ' : '第 ') + (j + 1) + (LANG === 'en' ? '' : ' 張'));
+    b.setAttribute('aria-label', (LANG === 'en' ? 'Photo ' : LANG === 'ko' ? '사진 ' : '第 ') + (j + 1) + (LANG === 'en' || LANG === 'ko' ? '' : ' 張'));
     b.innerHTML = '<img src="'+src+'" alt="" loading="lazy">';
     b.addEventListener('click', function(){ currentPhoto = j; fillLightbox(currentRoom); });
     thumbs.appendChild(b);
   });
-  document.getElementById('lbDesc').textContent = LANG === 'en' ? r.descEn : r.desc;
+  document.getElementById('lbDesc').textContent = LANG === 'en' ? r.descEn : LANG === 'ko' ? r.descKo : r.desc;
 }
 function openLightbox(i){
   currentRoom = i;
@@ -777,13 +805,13 @@ var cross = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-w
 var amenList = document.getElementById('amenList');
 function renderAmenities(){
   amenList.innerHTML = '';
-  (LANG === 'en' ? AMENITIES_EN : AMENITIES).forEach(function(a){
+  (LANG === 'en' ? AMENITIES_EN : LANG === 'ko' ? AMENITIES_KO : AMENITIES).forEach(function(a){
     var li = document.createElement('li');
     li.innerHTML = check + '<span></span>';
     li.querySelector('span').textContent = a;
     amenList.appendChild(li);
   });
-  (LANG === 'en' ? NOT_PROVIDED_EN : NOT_PROVIDED).forEach(function(a){
+  (LANG === 'en' ? NOT_PROVIDED_EN : LANG === 'ko' ? NOT_PROVIDED_KO : NOT_PROVIDED).forEach(function(a){
     var li = document.createElement('li');
     li.className = 'no';
     li.innerHTML = cross + '<span></span>';
@@ -813,6 +841,14 @@ function buildMessage(){
     lines.push('Occupants: ' + people);
     if (msg) lines.push('My question: ' + msg);
     lines.push('Thank you!');
+  } else if (LANG === 'ko') {
+    lines.push('안녕하세요. Bohol Diver House(팡라오 Poblacion 단독주택 임대, 월세 ₱40,000)에 대해 문의드립니다.');
+    if (name) lines.push('이름: ' + name);
+    if (date) lines.push('희망 입주일: ' + date);
+    lines.push('임대 기간: ' + term);
+    lines.push('입주 인원: ' + people);
+    if (msg) lines.push('문의 사항: ' + msg);
+    lines.push('감사합니다!');
   } else {
     lines.push('您好，我想詢問 Bohol Diver House（邦勞島 Poblacion 獨立房屋出租，月租 ₱40,000）。');
     if (name) lines.push('稱呼：' + name);
@@ -830,11 +866,11 @@ form.addEventListener('submit', function(e){
   msgOut.classList.add('show');
   msgGenerated = true;
   copyBtn.disabled = false;
-  copyBtn.textContent = LANG === 'en' ? 'Copy message' : '複製訊息';
+  copyBtn.textContent = LANG === 'en' ? 'Copy message' : LANG === 'ko' ? '메시지 복사' : '複製訊息';
 });
 copyBtn.addEventListener('click', function(){
   var text = msgOut.textContent;
-  function done(){ copyBtn.textContent = LANG === 'en' ? 'Copied' : '已複製'; }
+  function done(){ copyBtn.textContent = LANG === 'en' ? 'Copied' : LANG === 'ko' ? '복사됨' : '已複製'; }
   if (navigator.clipboard && navigator.clipboard.writeText){
     navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
   } else fallback();
@@ -854,11 +890,11 @@ document.getElementById('waBtn').addEventListener('click', function(){
   msgOut.classList.add('show');
   msgGenerated = true;
   copyBtn.disabled = false;
-  copyBtn.textContent = LANG === 'en' ? 'Copy message' : '複製訊息';
+  copyBtn.textContent = LANG === 'en' ? 'Copy message' : LANG === 'ko' ? '메시지 복사' : '複製訊息';
   window.open('https://wa.me/886960304581?text=' + encodeURIComponent(text), '_blank');
 });
 
-/* ── 中英文雙語：靜態文字對照表（改中文文案時同步改這裡）── */
+/* ── 中英韓三語：靜態文字對照表（改中文文案時同步改 I18N 與 I18N_KO）── */
 var I18N = {
   "租金":"Rent", "照片":"Photos", "周邊機能":"Nearby", "設備":"Amenities",
   "入住須知":"House Rules", "預約看房":"Book a Viewing",
@@ -891,8 +927,8 @@ var I18N = {
   "短租參考（Airbnb）":"Short-stay reference (Airbnb)",
   "每晚":"Per night", "約 ₱2,504–2,872":"approx. ₱2,504–2,872",
   "清潔費":"Cleaning fee", "週租折扣":"Weekly discount", "月租折扣":"Monthly discount",
-  "短租價格依日期浮動，以":"Short-stay prices vary by date; please refer to the",
-  "Airbnb 房源頁":"Airbnb listing", "顯示為準。":"for current rates.",
+  "短租價格依日期浮動，詳見":"Short-stay prices vary by date; see the ",
+  "Airbnb 房源頁":"Airbnb listing", "。":".",
   "空間照片":"Photos of the Space",
   "共 47 張實景照片，依空間分類。點任一空間可瀏覽該空間的全部照片。":"47 real photos in total, grouped by area. Tap any space to browse all of its photos.",
   "物件亮點":"Highlights",
@@ -956,6 +992,104 @@ var I18N = {
   "月租 ₱40,000（長租可議）・押金兩個月":"₱40,000/month (negotiable for long-term) · 2 months deposit"
 };
 
+/* ── 한국어 번역 대조표 ── */
+var I18N_KO = {
+  "租金":"월세", "照片":"사진", "周邊機能":"주변 환경", "設備":"시설·가전",
+  "入住須知":"입주 안내", "預約看房":"방문 예약",
+  "Poblacion・邦勞島（Panglao）・菲律賓":"Poblacion · 팡라오섬(Panglao) · 필리핀",
+  "全新裝潢獨立房屋出租，鄰近居民生活區與菜市場，居住機能極佳":"새로 리모델링한 단독주택 임대 — 현지 주거 지역과 재래시장이 가까워 생활이 편리해요",
+  "整棟約 100 平方米，溫潤木質調搭配現代簡約風，採光通風良好、格局方正。附私有院子與專屬停車位，鄰居單純友善、環境清淨。":"전체 약 100㎡ 규모로, 따뜻한 우드톤에 모던하고 심플한 인테리어를 갖췄고 채광과 환기가 좋으며 구조가 실용적이에요. 전용 마당과 주차 공간이 있고, 이웃이 친절하며 조용한 동네예요.",
+  "整棟出租":"집 전체 임대", "全新裝潢":"새로 리모델링", "90% 全新傢俱":"가구 90% 새것",
+  "私有院子":"전용 마당", "專屬停車位":"전용 주차 공간", "步行到菜市場":"재래시장 도보권",
+  "／月":"/ 월",
+  "押金兩個月・長租可議":"보증금 2개월분 · 장기 임대 시 협의 가능",
+  "不含水費、電費、瓦斯費":"수도·전기·가스 요금 별도",
+  "在 Airbnb 查看房源":"Airbnb에서 숙소 보기",
+  "WhatsApp 聯絡屋主":"WhatsApp으로 집주인에게 연락",
+  "外觀與院子":"외관과 마당", "全套廚房":"풀옵션 주방", "主臥室":"안방",
+  "約 100 ㎡":"약 100㎡", "整棟獨立房屋":"단독주택 전체",
+  "2 間臥室":"침실 2개", "主臥＋客房":"안방 + 게스트룸",
+  "1.5 間衛浴":"욕실 1.5개", "全套衛浴＋廁所":"욕실 + 별도 화장실",
+  "可住 3 人":"최대 3인 숙박", "4 張床":"침대 4개",
+  "曬衣・種花・烤肉":"빨래 건조 · 정원 · 바비큐", "院內停放":"마당 내 주차",
+  "租金與押金":"월세와 보증금",
+  "以長租為主，價格透明；短租可透過 Airbnb 預訂，下方為參考價格。":"주로 장기 임대이며 가격이 투명해요. 단기 숙박은 Airbnb로 예약할 수 있고, 아래는 참고 가격이에요.",
+  "／月（長租可議）":"/ 월 (장기 임대 시 협의 가능)",
+  "押金":"보증금", "兩個月租金":"월세 2개월분",
+  "水費、電費、瓦斯費":"수도·전기·가스 요금",
+  "不含，依實際使用計":"별도, 실사용량 기준 청구",
+  "使用範圍":"임대 범위", "整棟房屋含私有院子":"전용 마당을 포함한 집 전체",
+  "傢俱家電":"가구와 가전제품", "全附（見設備清單）":"전부 포함 (시설 목록 참고)",
+  "位置":"위치",
+  "Panglao North Coast Road, Bgy. Poblacion 附近":"Panglao North Coast Road, Brgy. Poblacion 인근",
+  "短租參考（Airbnb）":"단기 숙박 참고 가격 (Airbnb)",
+  "每晚":"1박", "約 ₱2,504–2,872":"약 ₱2,504–2,872",
+  "清潔費":"청소비", "週租折扣":"주간 할인", "月租折扣":"월간 할인",
+  "短租價格依日期浮動，詳見":"단기 숙박 가격은 날짜에 따라 달라지니 자세한 내용은 ",
+  "Airbnb 房源頁":"Airbnb 숙소 페이지", "。":"에서 확인해 주세요.",
+  "空間照片":"공간 사진",
+  "共 47 張實景照片，依空間分類。點任一空間可瀏覽該空間的全部照片。":"실제 사진 총 47장을 공간별로 나눴어요. 공간을 눌러 해당 공간의 모든 사진을 볼 수 있어요.",
+  "物件亮點":"이 집의 장점",
+  "全新裝潢的獨立房屋，在居民生活區裡過日子，去海灘與機場也都只要十幾分鐘車程。":"새로 리모델링한 단독주택으로 현지 주거 지역에서 생활하면서, 해변과 공항까지 차로 10~15분이면 갈 수 있어요.",
+  "全新裝潢・木質簡約風":"새 리모델링 · 우드톤 심플 인테리어",
+  "溫潤木質調搭配現代簡約設計，格局方正、採光通風良好，90% 傢俱為全新。":"따뜻한 우드톤에 모던하고 심플한 디자인을 더했고, 구조가 실용적이며 채광과 환기가 좋아요. 가구의 90%가 새것이에요.",
+  "院子可曬衣、種花，也能和朋友聚會烤肉；附戶外家具與專屬停車位。":"마당에서 빨래를 널고, 식물을 키우고, 친구들과 바비큐 모임을 즐길 수 있어요. 야외 가구와 전용 주차 공간도 갖췄어요.",
+  "生活機能步行可達":"생활 편의시설 도보권",
+  "傳統菜市場步行 5–7 分鐘，便利商店與雜貨店步行 1–3 分鐘，日常採買不用開車。":"재래시장은 도보 5~7분, 편의점과 동네 가게(사리사리 스토어)는 도보 1~3분 거리라 일상 장보기에 차가 필요 없어요.",
+  "近阿羅納海灘":"알로나 비치 인근",
+  "車程 10–15 分鐘到 Alona Beach，住在安靜的生活區，玩水潛水一樣方便。":"알로나 비치(Alona Beach)까지 차로 10~15분이라, 조용한 주거 지역에 살면서도 수영과 다이빙을 편하게 즐길 수 있어요.",
+  "清淨安心的社區":"조용하고 안전한 동네",
+  "鄰居單純友善；警察局、消防局、市政廳步行 5–10 分鐘可達。":"이웃이 소박하고 친절해요. 경찰서, 소방서, 시청까지 걸어서 5~10분이면 갈 수 있어요.",
+  "近邦勞島國際機場":"팡라오 국제공항 인근",
+  "車程 10–15 分鐘抵達機場，接送親友、往返外地都輕鬆。":"공항까지 차로 10~15분이라 가족·친구 픽업과 타지역 이동이 편해요.",
+  "位於 Poblacion 居民生活區，日常所需步行可達；海灘與機場車程約十幾分鐘。":"Poblacion 주거 지역에 있어 일상생활에 필요한 곳은 걸어갈 수 있고, 해변과 공항은 차로 10~15분 거리예요.",
+  "傳統菜市場":"재래시장", "新鮮食材、日常採買":"신선한 식재료와 일상 장보기",
+  "5–7 分鐘":"5~7분", "步行（車程 2 分鐘）":"도보 (차로 2분)",
+  "便利商店・雜貨店":"편의점 · 동네 가게", "臨時補給、生活用品":"간단한 장보기와 생활용품",
+  "1–3 分鐘":"1~3분", "步行":"도보",
+  "警察局・消防局・市政廳":"경찰서 · 소방서 · 시청",
+  "公家機關集中在生活圈內":"관공서가 생활권 안에 모여 있어요",
+  "5–10 分鐘":"5~10분",
+  "St. Augustine 教堂":"St. Augustine 성당", "Poblacion 地標教堂":"Poblacion의 랜드마크 성당",
+  "阿羅納海灘（Alona Beach）":"알로나 비치 (Alona Beach)", "游泳、潛水、餐廳酒吧":"수영, 다이빙, 레스토랑과 바",
+  "10–15 分鐘":"10~15분", "車程":"차로 이동",
+  "邦勞島國際機場":"팡라오 국제공항",
+  "全屋配備齊全，90% 為全新傢俱，拎包即可入住。":"집 전체에 필요한 가구가 갖춰져 있고 90%가 새 가구라, 짐만 들고 바로 입주할 수 있어요.",
+  "床位配置：主臥雙人床、客房雙層床、客廳沙發床，共 4 張床，最多 3 位過夜客人。":"침대 구성: 안방 더블베드, 게스트룸 2층 침대, 거실 소파베드 등 총 4개로 최대 3인까지 숙박할 수 있어요.",
+  "時間與人數":"입주 시간과 인원",
+  "入住時間":"체크인", "下午 3:00 後":"오후 3:00 이후",
+  "退房時間":"체크아웃", "中午 12:00 前":"낮 12:00 이전",
+  "過夜客人":"숙박 인원", "最多 3 位":"최대 3인",
+  "整間屋子含院子":"마당을 포함한 집 전체",
+  "房屋守則":"집 이용 규칙",
+  "寵物":"반려동물", "禁止攜帶":"동반 불가",
+  "舉辦活動／派對":"행사 / 파티", "不允許":"불가",
+  "未提供":"제공되지 않음",
+  "長租條件":"장기 임대 조건", "押金兩個月，租金可議":"보증금 2개월분, 월세 협의 가능",
+  "二號房間使用說明":"두 번째 방 이용 안내",
+  "二號房間目前暫定為貯藏室；如需使用該房間，請事先申請開啟，確認後再安排。":"두 번째 방은 현재 창고로 사용 중이에요. 이 방을 사용하시려면 미리 신청해 주세요. 확인 후 사용할 수 있도록 준비해 드릴게요.",
+  "聯絡與預約看房":"문의와 방문 예약",
+  "填好右邊的詢問內容，一鍵用 WhatsApp 傳給屋主即可；也可以直接透過 Airbnb 詢問或預訂短租。":"문의 내용을 작성해 WhatsApp으로 집주인에게 한 번에 보낼 수 있어요. Airbnb를 통해 직접 문의하거나 단기 숙박을 예약할 수도 있어요.",
+  "WhatsApp（電話聯絡）":"WhatsApp (전화 문의)",
+  "用 WhatsApp 聯絡":"WhatsApp으로 문의하기",
+  "前往 Airbnb 房源頁":"Airbnb 숙소 페이지로 이동",
+  "短租預訂、即時空房與價格以 Airbnb 頁面為準；長租請用 WhatsApp 直接聯絡屋主洽談。":"단기 숙박 예약과 실시간 공실·가격은 Airbnb 페이지를 기준으로 하며, 장기 임대는 WhatsApp으로 집주인과 직접 상담해 주세요.",
+  "產生詢問訊息":"문의 메시지 만들기",
+  "你的稱呼":"이름", "預計入住日期":"희망 입주일",
+  "租期":"임대 기간",
+  "長租（6 個月以上）":"장기 임대 (6개월 이상)", "長租（3–6 個月）":"장기 임대 (3~6개월)",
+  "月租（1–3 個月）":"월 단위 임대 (1~3개월)", "短租（1 個月內）":"단기 숙박 (1개월 미만)",
+  "還在考慮，先詢問":"아직 고민 중이에요 — 먼저 문의할게요",
+  "入住人數":"입주 인원",
+  "1 人":"1명", "2 人":"2명", "3 人":"3명",
+  "想問的問題":"궁금한 점", "（選填）":"(선택)",
+  "產生訊息":"메시지 만들기", "複製訊息":"메시지 복사",
+  "用 WhatsApp 傳送":"WhatsApp으로 보내기",
+  "Poblacion 獨立房屋出租":"Poblacion 단독주택 임대",
+  "Panglao North Coast Road, Bgy. Poblacion 附近・邦勞島・菲律賓":"Panglao North Coast Road, Brgy. Poblacion 인근 · 팡라오섬 · 필리핀",
+  "月租 ₱40,000（長租可議）・押金兩個月":"월세 ₱40,000 (장기 임대 시 협의 가능) · 보증금 2개월분"
+};
+
 /* 收集靜態文字節點（動態區塊由各自的 render 函式處理） */
 var textNodes = [];
 (function(){
@@ -976,40 +1110,57 @@ var zhTitle = document.title;
 var metaDesc = document.querySelector('meta[name="description"]');
 var zhDesc = metaDesc ? metaDesc.getAttribute('content') : '';
 
+var heroAlts = {
+  zh: ['房屋外觀與私有院子', '全套廚房與中島台', '主臥室雙人床與梳妝台'],
+  en: ['House exterior and private yard', 'Full kitchen with island', 'Master bedroom double bed and vanity'],
+  ko: ['집 외관과 전용 마당', '아일랜드가 있는 풀옵션 주방', '안방 더블베드와 화장대']
+};
 function setLang(lang){
   LANG = lang;
-  var en = lang === 'en';
-  document.documentElement.lang = en ? 'en' : 'zh-Hant';
+  var en = lang === 'en', ko = lang === 'ko';
+  document.documentElement.lang = en ? 'en' : ko ? 'ko' : 'zh-Hant';
   document.title = en
     ? 'Bohol Diver House | Detached House for Rent in Poblacion, Panglao — ₱40,000/month'
+    : ko
+    ? 'Bohol Diver House | 팡라오 Poblacion 단독주택 임대 — 월세 ₱40,000'
     : zhTitle;
   if (metaDesc) metaDesc.setAttribute('content', en
     ? 'Bohol Diver House — newly renovated detached house for rent in Poblacion, Panglao: about 100 sqm, 2 bedrooms, 1.5 bathrooms, private yard and dedicated parking. ₱40,000/month.'
+    : ko
+    ? 'Bohol Diver House — 팡라오 Poblacion의 새로 리모델링한 단독주택 임대: 약 100㎡, 침실 2개, 욕실 1.5개, 전용 마당과 주차 공간. 월세 ₱40,000.'
     : zhDesc);
   textNodes.forEach(function(t){
     var key = t.zh.trim();
-    t.node.nodeValue = (en && I18N[key]) ? t.zh.replace(key, I18N[key]) : t.zh;
+    var tr = en ? I18N[key] : ko ? I18N_KO[key] : null;
+    t.node.nodeValue = tr ? t.zh.replace(key, tr) : t.zh;
   });
-  document.querySelector('.nav nav').setAttribute('aria-label', en ? 'Page navigation' : '頁面導覽');
-  document.querySelector('.hero-photos').setAttribute('aria-label', en ? 'House photos' : '房屋照片');
-  document.getElementById('lbClose').setAttribute('aria-label', en ? 'Close' : '關閉');
-  document.getElementById('fName').placeholder = en ? 'e.g. Mr. Santos' : '例：王先生';
+  document.querySelector('.nav nav').setAttribute('aria-label', en ? 'Page navigation' : ko ? '페이지 탐색' : '頁面導覽');
+  document.querySelector('.hero-photos').setAttribute('aria-label', en ? 'House photos' : ko ? '집 사진' : '房屋照片');
+  document.querySelectorAll('.hero-photos img').forEach(function(img, i){ img.alt = heroAlts[lang][i]; });
+  document.getElementById('lbClose').setAttribute('aria-label', en ? 'Close' : ko ? '닫기' : '關閉');
+  document.getElementById('fName').placeholder = en ? 'e.g. Mr. Santos' : ko ? '예: 김민준' : '例：王先生';
   document.getElementById('fMsg').placeholder = en
     ? "e.g. I'd like to view the house this Saturday afternoon; can the second bedroom be opened for use?"
+    : ko
+    ? '예: 이번 주 토요일 오후에 방문하고 싶어요. 두 번째 방도 사용할 수 있나요?'
     : '例：想預約本週六下午看房；二號房間可以開啟使用嗎？';
-  var bZh = document.getElementById('langZh'), bEn = document.getElementById('langEn');
-  bZh.classList.toggle('active', !en); bZh.setAttribute('aria-pressed', String(!en));
-  bEn.classList.toggle('active', en);  bEn.setAttribute('aria-pressed', String(en));
+  [['langZh', 'zh'], ['langEn', 'en'], ['langKo', 'ko']].forEach(function(pair){
+    var b = document.getElementById(pair[0]);
+    var on = lang === pair[1];
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-pressed', String(on));
+  });
   renderGallery();
   renderAmenities();
   if (dlg.open && currentRoom >= 0) fillLightbox(currentRoom);
   if (msgGenerated){
     msgOut.textContent = buildMessage();
-    copyBtn.textContent = en ? 'Copy message' : '複製訊息';
+    copyBtn.textContent = en ? 'Copy message' : ko ? '메시지 복사' : '複製訊息';
   }
 }
 document.getElementById('langZh').addEventListener('click', function(){ setLang('zh'); });
 document.getElementById('langEn').addEventListener('click', function(){ setLang('en'); });
+document.getElementById('langKo').addEventListener('click', function(){ setLang('ko'); });
 
 </script>
 </body>
