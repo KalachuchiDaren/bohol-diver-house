@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kalachuchidaren.github.io/bohol-diver-house/sitemap.xml
