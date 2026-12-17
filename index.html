@@ -350,6 +350,19 @@
     border-radius:var(--radius);padding:18px 20px;margin-top:20px;font-size:15px}
   .callout b{display:block;margin-bottom:4px}
 
+
+  /* 潛水專區 */
+  .dive-hero{background:linear-gradient(135deg,var(--teal-deep),var(--teal));color:#eaf6f1;border-radius:var(--radius);padding:26px 24px;margin-bottom:20px}
+  .dive-hero h3{color:#fff;font-size:22px;margin-bottom:8px}
+  .dive-hero p{color:#cfe3da;max-width:720px}
+  .dive-badge{display:inline-block;background:#ffd9ae;color:#5b3a12;font-weight:800;font-size:14px;padding:4px 14px;border-radius:999px;margin-bottom:12px}
+  .dive-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  @media (max-width:820px){ .dive-grid{grid-template-columns:1fr} }
+  .dive-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .dive-card h3{font-size:18px;margin-bottom:6px}
+  .dive-card p{color:var(--muted);font-size:15px}
+  .dive-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+
   /* 聯絡 */
   .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px;align-items:start}
   @media (max-width:820px){ .contact-grid{grid-template-columns:1fr} }
@@ -414,6 +427,7 @@
       <a href="#map">Map</a>
       <a href="#amenities">Amenities</a>
       <a href="#rules">House Rules</a>
+      <a href="#dive">Dive Bohol</a>
       <a class="cta" href="#contact">Book a Viewing</a>
     </nav>
     <div class="lang-toggle" role="group" aria-label="Language / 語言切換 / 언어 선택">
@@ -702,6 +716,33 @@
         <b>About the second bedroom</b>
         The second bedroom is currently used as a storage room. If you need to use it, please ask in advance so we can arrange to open it for you.
       </div>
+    </div>
+  </section>
+
+
+  <!-- ═══ Dive Bohol ═══ -->
+  <section id="dive">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Dive Bohol — Guest Discount</h2>
+        <p>Stay with us and dive with Enjoy Islands, a PADI 5 Star Instructor Development Center with Chinese-speaking instructors based in Bohol.</p>
+      </div>
+      <div class="dive-hero">
+        <span class="dive-badge">House guests: 5% off diving courses</span>
+        <h3>Wake up in Panglao, dive Balicasag by morning</h3>
+        <p>Bohol is famous for the Balicasag Island marine sanctuary, sea turtles, coral walls and warm water all year round. Book your course through us and mention you are a Bohol Diver House guest to get 5% off.</p>
+      </div>
+      <div class="dive-grid">
+        <div class="dive-card"><h3>Discover Scuba Diving</h3><p>No license needed. A first taste of the underwater world with a professional instructor, perfect if you are not sure diving is for you yet.</p></div>
+        <div class="dive-card"><h3>PADI Open Water Course</h3><p>Get certified in Bohol's warm, clear water. Pool training plus open-water dives, with Chinese-speaking instructors on site.</p></div>
+        <div class="dive-card"><h3>Fun Dive — Balicasag &amp; Panglao</h3><p>For certified divers: boat dives to Balicasag Island sanctuary and Panglao dive sites. Slots for Balicasag are limited, book early.</p></div>
+        <div class="dive-card"><h3>Freediving &amp; Underwater Photos</h3><p>Freediving sessions with underwater photo and video shooting, so you take home more than memories.</p></div>
+      </div>
+      <div class="dive-actions">
+        <a class="btn btn-wa" href="https://wa.me/886960304581?text=Hi%2C%20I%27m%20a%20Bohol%20Diver%20House%20guest%20and%20I%27d%20like%20the%205%25%20diving%20course%20discount." target="_blank" rel="noopener">Book diving on WhatsApp</a>
+        <a class="btn btn-teal" href="https://enjoyislands.com/" target="_blank" rel="noopener">Enjoy Islands Diving</a>
+      </div>
+      <p class="fine">Courses are operated by Enjoy Islands (海島瘋潛水旅遊), a licensed PADI dive center and travel agency. Final prices, schedules and inclusions are confirmed on booking; the 5% guest discount applies to diving courses booked through the house.</p>
     </div>
   </section>
 
@@ -1180,6 +1221,23 @@ var I18N_ZH = {
   "Fill in the inquiry form and send it to the owner on WhatsApp with one tap — or ask and book a short stay directly through Airbnb.": "填好右邊的詢問內容，一鍵用 WhatsApp 傳給屋主即可；也可以直接透過 Airbnb 詢問或預訂短租。",
   "WhatsApp (phone contact)": "WhatsApp（電話聯絡）",
   "Local agent — Judy (Panglao, Philippines)": "當地代理人 Judy（菲律賓邦勞島）",
+  "Dive Bohol": "薄荷島潛水",
+  "Dive Bohol — Guest Discount": "薄荷島潛水 — 住客優惠",
+  "Stay with us and dive with Enjoy Islands, a PADI 5 Star Instructor Development Center with Chinese-speaking instructors based in Bohol.": "住在我們家，跟海島瘋潛水旅遊一起下水：PADI 五星教練發展中心，薄荷島有中文教練駐點。",
+  "House guests: 5% off diving courses": "住客專屬：潛水課程 95 折",
+  "Wake up in Panglao, dive Balicasag by morning": "在邦勞島醒來，早上就去巴黎卡薩潛水",
+  "Bohol is famous for the Balicasag Island marine sanctuary, sea turtles, coral walls and warm water all year round. Book your course through us and mention you are a Bohol Diver House guest to get 5% off.": "薄荷島以巴黎卡薩保育區、海龜、珊瑚大斷層和全年溫暖海水聞名。透過我們報名課程，說明是 Bohol Diver House 住客，即享 95 折。",
+  "Discover Scuba Diving": "體驗潛水",
+  "No license needed. A first taste of the underwater world with a professional instructor, perfect if you are not sure diving is for you yet.": "不用證照，在專業教練帶領下第一次探索水下世界，適合還不確定要不要考照的你。",
+  "PADI Open Water Course": "PADI Open Water 考證",
+  "Get certified in Bohol's warm, clear water. Pool training plus open-water dives, with Chinese-speaking instructors on site.": "在薄荷島溫暖清澈的海水考照，泳池訓練加開放水域潛水，中文教練駐點教學。",
+  "Fun Dive — Balicasag & Panglao": "Fun Dive — 巴黎卡薩與邦勞島",
+  "For certified divers: boat dives to Balicasag Island sanctuary and Panglao dive sites. Slots for Balicasag are limited, book early.": "持證潛水員專屬：船潛巴黎卡薩保育區與邦勞島潛點。巴黎卡薩名額有限，建議提早預約。",
+  "Freediving & Underwater Photos": "自由潛水與水下攝影",
+  "Freediving sessions with underwater photo and video shooting, so you take home more than memories.": "自由潛水跟拍行程，水下照片影片一次到位，帶回的不只是回憶。",
+  "Book diving on WhatsApp": "WhatsApp 報名潛水",
+  "Enjoy Islands Diving": "海島瘋潛水旅遊",
+  "Courses are operated by Enjoy Islands (海島瘋潛水旅遊), a licensed PADI dive center and travel agency. Final prices, schedules and inclusions are confirmed on booking; the 5% guest discount applies to diving courses booked through the house.": "課程由海島瘋潛水旅遊承辦，為合法 PADI 潛水中心與旅行社。最終價格、時間與包含項目以報名確認為準；住客 95 折適用於透過本屋報名的潛水課程。",
   "Contact on WhatsApp": "用 WhatsApp 聯絡",
   "Go to the Airbnb listing": "前往 Airbnb 房源頁",
   "Short stays can also be booked through Airbnb; for monthly or longer stays, please contact the owner directly on WhatsApp.": "短租也可透過 Airbnb 預訂；月租以上請用 WhatsApp 直接聯絡屋主。",
@@ -1340,6 +1398,23 @@ var I18N_KO = {
   "Fill in the inquiry form and send it to the owner on WhatsApp with one tap — or ask and book a short stay directly through Airbnb.": "문의 내용을 작성해 WhatsApp으로 집주인에게 한 번에 보낼 수 있어요. Airbnb를 통해 직접 문의하거나 단기 숙박을 예약할 수도 있어요.",
   "WhatsApp (phone contact)": "WhatsApp (전화 문의)",
   "Local agent — Judy (Panglao, Philippines)": "현지 에이전트 Judy (필리핀 팡라오)",
+  "Dive Bohol": "보홀 다이빙",
+  "Dive Bohol — Guest Discount": "보홀 다이빙 — 투숙객 할인",
+  "Stay with us and dive with Enjoy Islands, a PADI 5 Star Instructor Development Center with Chinese-speaking instructors based in Bohol.": "저희 집에 머물며 PADI 5스타 강사 개발 센터인 Enjoy Islands와 함께 다이빙하세요. 보홀에 중국어 강사가 상주합니다.",
+  "House guests: 5% off diving courses": "투숙객 전용: 다이빙 코스 5% 할인",
+  "Wake up in Panglao, dive Balicasag by morning": "팡라오에서 일어나 아침에 발리카삭에서 다이빙",
+  "Bohol is famous for the Balicasag Island marine sanctuary, sea turtles, coral walls and warm water all year round. Book your course through us and mention you are a Bohol Diver House guest to get 5% off.": "보홀은 발리카삭 해양보호구역, 바다거북, 산호 절벽과 연중 따뜻한 바다로 유명합니다. 저희를 통해 코스를 예약하고 투숙객이라고 말씀하시면 5% 할인을 받으실 수 있습니다.",
+  "Discover Scuba Diving": "체험 다이빙",
+  "No license needed. A first taste of the underwater world with a professional instructor, perfect if you are not sure diving is for you yet.": "자격증 없이 전문 강사와 함께 수중 세계를 처음 경험해 보세요.",
+  "PADI Open Water Course": "PADI 오픈워터 코스",
+  "Get certified in Bohol's warm, clear water. Pool training plus open-water dives, with Chinese-speaking instructors on site.": "보홀의 따뜻하고 맑은 바다에서 자격증을 취득하세요. 수영장 훈련과 개방 수역 다이빙이 포함됩니다.",
+  "Fun Dive — Balicasag & Panglao": "펀 다이빙 — 발리카삭 & 팡라오",
+  "For certified divers: boat dives to Balicasag Island sanctuary and Panglao dive sites. Slots for Balicasag are limited, book early.": "자격증 보유 다이버 전용: 발리카삭 보호구역과 팡라오 다이빙 포인트 보트 다이빙. 발리카삭은 자리가 제한되어 있어 조기 예약을 권장합니다.",
+  "Freediving & Underwater Photos": "프리다이빙 & 수중 촬영",
+  "Freediving sessions with underwater photo and video shooting, so you take home more than memories.": "수중 사진과 영상 촬영이 포함된 프리다이빙 세션입니다.",
+  "Book diving on WhatsApp": "WhatsApp으로 다이빙 예약",
+  "Enjoy Islands Diving": "Enjoy Islands 다이빙",
+  "Courses are operated by Enjoy Islands (海島瘋潛水旅遊), a licensed PADI dive center and travel agency. Final prices, schedules and inclusions are confirmed on booking; the 5% guest discount applies to diving courses booked through the house.": "코스는 정식 PADI 다이빙 센터이자 여행사인 Enjoy Islands에서 운영합니다. 최종 가격과 일정은 예약 시 확정되며, 5% 투숙객 할인은 저희 집을 통해 예약한 다이빙 코스에 적용됩니다.",
   "Contact on WhatsApp": "WhatsApp으로 문의하기",
   "Go to the Airbnb listing": "Airbnb 숙소 페이지로 이동",
   "Short stays can also be booked through Airbnb; for monthly or longer stays, please contact the owner directly on WhatsApp.": "단기 숙박은 Airbnb로도 예약할 수 있어요. 1개월 이상 임대는 WhatsApp으로 집주인에게 직접 문의해 주세요.",
