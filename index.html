@@ -265,6 +265,17 @@
 
   /* ── 規格條 ── */
   .stats{background:var(--surface);border-bottom:1px solid var(--line)}
+  .smart{background:linear-gradient(135deg,var(--teal-deep),var(--teal));color:#f2f7f4}
+  .smart-in{padding-top:34px;padding-bottom:38px}
+  .smart h2{font-size:clamp(24px,3.4vw,32px);font-weight:900;margin:0 0 6px}
+  .smart .lead{color:#cfe3da;margin:0 0 20px;max-width:44em}
+  .smart-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  @media(max-width:900px){.smart-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.smart-grid{grid-template-columns:1fr}}
+  .smart-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:20px}
+  .smart-card .ic{font-size:26px;line-height:1;margin-bottom:10px}
+  .smart-card b{display:block;font-size:17px;margin-bottom:6px}
+  .smart-card p{margin:0;color:#cfe3da;font-size:14.5px}
   .stats-in{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding-top:20px;padding-bottom:20px}
   .stat{text-align:center;padding:6px 2px}
   .stat svg{width:26px;height:26px;color:var(--teal)}
@@ -512,6 +523,20 @@
       </div>
     </div>
   </div>
+
+  <!-- ═══ Smart & Secure ═══ -->
+  <section class="smart" id="smart">
+    <div class="wrap smart-in">
+      <h2>Fast Wi-Fi, SkyTV &amp; 24/7 Security</h2>
+      <p class="lead">Rare for a Panglao rental: true fiber internet, cable TV and outdoor cameras — all included in the rent, ready for remote work and peace of mind.</p>
+      <div class="smart-grid">
+        <div class="smart-card"><div class="ic">📶</div><b>200 Mbps Fiber Wi-Fi</b><p>Converge Super FiberX Play with WiFi-6 modem, included in rent. Work, stream and video-call without limits.</p></div>
+        <div class="smart-card"><div class="ic">📺</div><b>SkyTV up to 54 Channels</b><p>Xperience Hub + SkyTV included, on a 55-inch Samsung Crystal UHD TV with B400F Soundbar.</p></div>
+        <div class="smart-card"><div class="ic">🛡️</div><b>4 Outdoor Security Cameras</b><p>Mi Wireless Outdoor Security Camera 1080p x4 watching the entrances and yard, day and night.</p></div>
+        <div class="smart-card"><div class="ic">🏠</div><b>Move-in Ready</b><p>90% brand-new furniture, 3 air conditioners, full kitchen and laundry — just bring your suitcase.</p></div>
+      </div>
+    </div>
+  </section>
 
   <!-- ═══ Rent ═══ -->
   <section id="rent">
@@ -1114,6 +1139,17 @@ var I18N_ZH = {
   "Private yard": "私有院子",
   "Dedicated parking": "專屬停車位",
   "Walk to the public market": "步行到菜市場",
+  "Fast Wi-Fi, SkyTV & 24/7 Security": "高速光纖、SkyTV 與 24 小時保全",
+  "Rare for a Panglao rental: true fiber internet, cable TV and outdoor cameras — all included in the rent, ready for remote work and peace of mind.": "邦勞島出租屋少見的配備：真光纖網路、有線電視與戶外監視器，全部含在租金內，遠端工作與安心居住一次到位。",
+  "200 Mbps Fiber Wi-Fi": "200 Mbps 光纖 Wi-Fi",
+  "Converge Super FiberX Play with WiFi-6 modem, included in rent. Work, stream and video-call without limits.": "Converge Super FiberX Play＋WiFi-6 Modem，租金含網路，工作、串流、視訊通話不限流量。",
+  "SkyTV up to 54 Channels": "SkyTV 最高 54 頻道",
+  "Xperience Hub + SkyTV included, on a 55-inch Samsung Crystal UHD TV with B400F Soundbar.": "附 Xperience Hub＋SkyTV，搭配 55 吋 Samsung Crystal UHD 電視與 B400F Soundbar。",
+  "4 Outdoor Security Cameras": "戶外監視器 4 台",
+  "Mi Wireless Outdoor Security Camera 1080p x4 watching the entrances and yard, day and night.": "Mi Wireless Outdoor Security Camera 1080p x4，日夜守護出入口與院子。",
+  "Move-in Ready": "拎包入住",
+  "90% brand-new furniture, 3 air conditioners, full kitchen and laundry — just bring your suitcase.": "90% 全新家具、3 台冷氣、完整廚房與洗衣設備，帶行李就能住。",
+
   "200 Mbps fiber Wi-Fi included": "200 Mbps 光纖 Wi-Fi 含租金",
   "SkyTV up to 54 channels": "SkyTV 最高 54 頻道",
   "4 outdoor security cameras": "戶外監視器 4 台",
@@ -1301,6 +1337,17 @@ var I18N_KO = {
   "Private yard": "전용 마당",
   "Dedicated parking": "전용 주차 공간",
   "Walk to the public market": "재래시장 도보권",
+  "Fast Wi-Fi, SkyTV & 24/7 Security": "빠른 광섬유, SkyTV, 24시간 보안",
+  "Rare for a Panglao rental: true fiber internet, cable TV and outdoor cameras — all included in the rent, ready for remote work and peace of mind.": "팡라오 임대주택에서는 드문 구성: 진짜 광섬유 인터넷, 케이블 TV, 실외 카메라까지 월세에 모두 포함되어 재택근무와 안심 거주가 가능합니다.",
+  "200 Mbps Fiber Wi-Fi": "200Mbps 광섬유 Wi-Fi",
+  "Converge Super FiberX Play with WiFi-6 modem, included in rent. Work, stream and video-call without limits.": "Converge Super FiberX Play + WiFi-6 모뎀, 월세 포함. 업무·스트리밍·화상통화 무제한.",
+  "SkyTV up to 54 Channels": "SkyTV 최대 54채널",
+  "Xperience Hub + SkyTV included, on a 55-inch Samsung Crystal UHD TV with B400F Soundbar.": "Xperience Hub + SkyTV 포함, 55인치 Samsung Crystal UHD TV와 B400F 사운드바.",
+  "4 Outdoor Security Cameras": "실외 보안 카메라 4대",
+  "Mi Wireless Outdoor Security Camera 1080p x4 watching the entrances and yard, day and night.": "Mi Wireless Outdoor Security Camera 1080p x4, 출입구와 마당을 밤낮으로 지킵니다.",
+  "Move-in Ready": "바로 입주 가능",
+  "90% brand-new furniture, 3 air conditioners, full kitchen and laundry — just bring your suitcase.": "90% 새 가구, 에어컨 3대, 풀 키친과 세탁 시설 — 짐만 가져오세요.",
+
   "200 Mbps fiber Wi-Fi included": "200Mbps 광섬유 Wi-Fi 포함",
   "SkyTV up to 54 channels": "SkyTV 최대 54채널",
   "4 outdoor security cameras": "실외 보안 카메라 4대",
